@@ -1,0 +1,13 @@
+category,Logistic Regression,Random Forest,XGBoost,fraud_in_category
+es_sportsandtoys,72,113,104,344
+es_health,149,160,152,336
+es_wellnessandbeauty,121,88,93,170
+es_hotelservices,39,43,41,128
+es_travel,6,18,7,114
+es_leisure,0,10,0,88
+es_hyper,61,40,36,64
+es_home,28,29,28,54
+es_otherservices,18,18,16,48
+es_tech,19,12,12,38
+es_barsandrestaurants,28,23,24,30
+es_fashion,19,12,12,26

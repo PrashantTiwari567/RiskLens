@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-07T08:44:27+00:00",
+  "purpose": "One-time test evaluation with frozen models and thresholds (Progress Report 3)",
+  "freeze_file": "r3_freeze.json",
+  "freeze_commit": "ea799f08ec7f0aea7ee44de949509bc58f42cf7e",
+  "freeze_commit_time": "2026-12-07T02:27:46-06:00",
+  "freeze_pushed": true,
+  "test_partition": {
+    "rows": 133231,
+    "fraud": 1440,
+    "steps": [
+      144,
+      179
+    ]
+  },
+  "thresholds": {
+    "Logistic Regression": 0.98,
+    "Random Forest": 0.98,
+    "XGBoost": 0.98
+  },
+  "category_baseline_threshold": 0.19,
+  "test_evaluated": true,
+  "retuned_after_test": false,
+  "retrained_on_validation": false,
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}
