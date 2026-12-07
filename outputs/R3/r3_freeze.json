@@ -1,0 +1,97 @@
+{
+  "purpose": "Models, settings and thresholds frozen BEFORE the test partition is opened (Progress Report 3).",
+  "created_utc": "2026-12-07T08:19:24+00:00",
+  "notebook": "RiskLens_04_Freeze_and_Test.ipynb",
+  "data": {
+    "features": [
+      "amount",
+      "category"
+    ],
+    "target": "fraud",
+    "train_steps": [
+      0,
+      107
+    ],
+    "validation_steps": [
+      108,
+      143
+    ],
+    "test_steps": [
+      144,
+      179
+    ]
+  },
+  "models": {
+    "Logistic Regression": {
+      "pipeline_steps": [
+        "preprocessing",
+        "classifier"
+      ],
+      "estimator": "LogisticRegression",
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42
+      },
+      "selected_threshold": 0.98,
+      "model_file": "r2_logistic_regression_pipeline.joblib",
+      "model_file_sha256": "512d5b8418113ed768db1739545e4b95561e908227b1638eef7ac3081d70cfda"
+    },
+    "Random Forest": {
+      "pipeline_steps": [
+        "preprocessing",
+        "classifier"
+      ],
+      "estimator": "RandomForestClassifier",
+      "settings": {
+        "n_estimators": 300,
+        "min_samples_leaf": 25,
+        "class_weight": "balanced_subsample",
+        "random_state": 42
+      },
+      "selected_threshold": 0.98,
+      "model_file": "mid_random_forest_pipeline.joblib",
+      "model_file_sha256": "fae699b4613c1a9e574b42b0ed364315ec0513b2e335b7b80c31dde26e20d984"
+    },
+    "XGBoost": {
+      "pipeline_steps": [
+        "preprocessing",
+        "classifier"
+      ],
+      "estimator": "XGBClassifier",
+      "settings": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "scale_pos_weight": 75.9888888888889,
+        "tree_method": "hist",
+        "random_state": 42
+      },
+      "selected_threshold": 0.98,
+      "model_file": "mid_xgboost_pipeline.joblib",
+      "model_file_sha256": "a6ccd2290b9c2d3c99e1c7184bd3f76ec6d07e916e50baae08e274c675c63f37"
+    }
+  },
+  "baselines": {
+    "Always legitimate": "never flags a transaction",
+    "Category-only": {
+      "rule": "score = training fraud rate of the category",
+      "selected_threshold": 0.19
+    }
+  },
+  "selection_rules": {
+    "settings": "highest validation average precision",
+    "threshold": "maximum validation F1 over thresholds 0.00-1.00 in steps of 0.01; ties: higher precision, then higher threshold"
+  },
+  "validation_check": "PASS: loaded models reproduce the midterm validation table",
+  "test_partition_opened_before_freeze": false,
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}
