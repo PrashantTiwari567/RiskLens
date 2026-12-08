@@ -1,0 +1,7 @@
+model,recorded gender,re-scored as,legitimate,false alarms (recorded),false alarms (re-scored),fraud cases,fraud caught (recorded),fraud caught (re-scored)
+Logistic Regression,female,male,69323,193,134,943,765,737
+Logistic Regression,male,female,57678,85,114,495,397,412
+Random Forest,female,male,69323,181,121,943,784,741
+Random Forest,male,female,57678,92,122,495,401,414
+XGBoost,female,male,69323,87,56,943,714,679
+XGBoost,male,female,57678,41,56,495,368,383

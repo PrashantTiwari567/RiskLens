@@ -1,0 +1,55 @@
+family,comparison,metric,difference,ci_low,ci_high,decision
+primary,Logistic Regression: extended minus base,f1,0.11647759037388072,0.09872631558697614,0.13416153502243294,extended better
+primary,Logistic Regression: extended minus base,average_precision,0.1391601639314175,0.12301249823357052,0.15472970992427665,
+primary,Logistic Regression: extended minus base,recall,0.18680555555555556,0.16388888888888886,0.20833333333333337,
+primary,Logistic Regression: extended minus base,precision,0.013221909994547754,-0.014576730924624581,0.03831943629206798,
+primary,Logistic Regression: extended minus base,false_alarms,32.0,-4.0,73.0,
+primary,Logistic Regression: extended minus base,fraud_amount_caught_share,0.06360993892086864,0.051816846171683945,0.07688614016472434,
+primary,Random Forest: extended minus base,f1,0.09324291912353144,0.07592819377264062,0.1120748828649862,extended better
+primary,Random Forest: extended minus base,average_precision,0.11351805778803592,0.09921593338586143,0.12768609171463566,
+primary,Random Forest: extended minus base,recall,0.18888888888888888,0.16874999999999996,0.2090277777777778,
+primary,Random Forest: extended minus base,precision,-0.05900449129127672,-0.08312353707914687,-0.033372073754245474,
+primary,Random Forest: extended minus base,false_alarms,118.0,83.0,151.0,
+primary,Random Forest: extended minus base,fraud_amount_caught_share,0.0614473041925806,0.049813528200949905,0.07417145810557484,
+primary,XGBoost: extended minus base,f1,0.07823245810980073,0.06364960873571411,0.09154721485093109,extended better
+primary,XGBoost: extended minus base,average_precision,0.12227605715997125,0.10774206373487347,0.13617269688920716,
+primary,XGBoost: extended minus base,recall,0.09444444444444444,0.07638888888888884,0.11180555555555549,
+primary,XGBoost: extended minus base,precision,0.046446999140040135,0.018779945065698363,0.07293434945371498,
+primary,XGBoost: extended minus base,false_alarms,-41.0,-74.0,-7.975000000000136,
+primary,XGBoost: extended minus base,fraud_amount_caught_share,0.027639918842582545,0.021078299766503127,0.034639365238237664,
+secondary (base models),Logistic Regression minus Random Forest (base),f1,-0.020502799619171896,-0.037242470253536136,-0.0038896072264279443,Random Forest higher
+secondary (base models),Logistic Regression minus Random Forest (base),average_precision,-0.028661306164865286,-0.04181318957804467,-0.01714418869357164,
+secondary (base models),Logistic Regression minus Random Forest (base),recall,0.004166666666666763,-0.015277777777777724,0.024305555555555473,
+secondary (base models),Logistic Regression minus Random Forest (base),precision,-0.068769339234656,-0.09068836150623437,-0.04915657929736363,
+secondary (base models),Logistic Regression minus Random Forest (base),false_alarms,81.0,58.0,107.0,
+secondary (base models),Logistic Regression minus Random Forest (base),fraud_amount_caught_share,0.001633699044177206,-0.009518378909994313,0.012452922332749696,
+secondary (base models),Logistic Regression minus XGBoost (base),f1,-0.029824212506974535,-0.04330461488507935,-0.016020306600870032,XGBoost higher
+secondary (base models),Logistic Regression minus XGBoost (base),average_precision,-0.027849038288838668,-0.03910149675894627,-0.017989356251441022,
+secondary (base models),Logistic Regression minus XGBoost (base),recall,-0.02430555555555547,-0.04097222222222219,-0.00694444444444442,
+secondary (base models),Logistic Regression minus XGBoost (base),precision,-0.0381360718174385,-0.050262145326090905,-0.026352473205541262,
+secondary (base models),Logistic Regression minus XGBoost (base),false_alarms,41.0,27.0,55.0,
+secondary (base models),Logistic Regression minus XGBoost (base),fraud_amount_caught_share,-0.01674041388901093,-0.02547423819174597,-0.008231166966468013,
+secondary (base models),Random Forest minus XGBoost (base),f1,-0.009321412887802638,-0.018414893713483736,-0.0006088623290480237,XGBoost higher
+secondary (base models),Random Forest minus XGBoost (base),average_precision,0.0008122678760266178,-0.004852343731431277,0.006610120215589564,
+secondary (base models),Random Forest minus XGBoost (base),recall,-0.028472222222222232,-0.040277777777777746,-0.01736111111111116,
+secondary (base models),Random Forest minus XGBoost (base),precision,0.030633267417217502,0.014628075661837705,0.04849250338886037,
+secondary (base models),Random Forest minus XGBoost (base),false_alarms,-40.0,-62.0,-21.0,
+secondary (base models),Random Forest minus XGBoost (base),fraud_amount_caught_share,-0.018374112933188136,-0.02621981679858992,-0.011650578666188065,
+secondary (extended models),Logistic Regression minus Random Forest (extended),f1,0.002731871631177385,-0.006843625945490883,0.011659409527866546,not clearly different
+secondary (extended models),Logistic Regression minus Random Forest (extended),average_precision,-0.0030192000214837034,-0.010541913219484318,0.003914073779975567,
+secondary (extended models),Logistic Regression minus Random Forest (extended),recall,0.002083333333333437,-0.012500000000000067,0.016666666666666607,
+secondary (extended models),Logistic Regression minus Random Forest (extended),precision,0.003457062051168469,-0.008780710261646247,0.01426973283168598,
+secondary (extended models),Logistic Regression minus Random Forest (extended),false_alarms,-5.0,-24.0,15.0,
+secondary (extended models),Logistic Regression minus Random Forest (extended),fraud_amount_caught_share,0.0037963337724652435,-0.0030645770101552,0.011260409695517415,
+secondary (extended models),Logistic Regression minus XGBoost (extended),f1,0.00842091975710546,-0.0008301210705215439,0.018142166065150803,not clearly different
+secondary (extended models),Logistic Regression minus XGBoost (extended),average_precision,-0.010964931517392418,-0.018393585557630567,-0.0041925742107159925,
+secondary (extended models),Logistic Regression minus XGBoost (extended),recall,0.06805555555555565,0.05625000000000002,0.08055555555555549,
+secondary (extended models),Logistic Regression minus XGBoost (extended),precision,-0.07136116096293088,-0.08364566713704308,-0.058457681062773166,
+secondary (extended models),Logistic Regression minus XGBoost (extended),false_alarms,114.0,94.0,133.0,
+secondary (extended models),Logistic Regression minus XGBoost (extended),fraud_amount_caught_share,0.01922960618927516,0.014873340553693984,0.024091000424441848,
+secondary (extended models),Random Forest minus XGBoost (extended),f1,0.005689048125928076,-0.006368231437196386,0.01909537315966424,not clearly different
+secondary (extended models),Random Forest minus XGBoost (extended),average_precision,-0.007945731495908714,-0.01130071199610283,-0.004612014120629066,
+secondary (extended models),Random Forest minus XGBoost (extended),recall,0.06597222222222221,0.05138888888888893,0.08194444444444438,
+secondary (extended models),Random Forest minus XGBoost (extended),precision,-0.07481822301409935,-0.08958692540397399,-0.059489986999651,
+secondary (extended models),Random Forest minus XGBoost (extended),false_alarms,119.0,96.0,141.02499999999986,
+secondary (extended models),Random Forest minus XGBoost (extended),fraud_amount_caught_share,0.015433272416809918,0.008048319473362276,0.022540808352574635,

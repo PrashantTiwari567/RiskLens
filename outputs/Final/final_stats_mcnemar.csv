@@ -1,0 +1,19 @@
+family,comparison,cases,flagged_by_first_only,flagged_by_second_only,p_value,p_holm,significant_at_0.05
+primary,Logistic Regression: extended vs base,fraud cases (catches),274,5,2.8496363845397666e-74,1.70978183072386e-73,True
+primary,Logistic Regression: extended vs base,legitimate payments (false alarms),170,138,0.07716055023755887,0.07716055023755887,False
+primary,Random Forest: extended vs base,fraud cases (catches),288,16,1.1053119376428926e-65,5.526559688214463e-65,True
+primary,Random Forest: extended vs base,legitimate payments (false alarms),186,68,7.455506299069298e-14,2.2366518897207894e-13,True
+primary,XGBoost: extended vs base,fraud cases (catches),166,30,5.1540094687477794e-24,2.0616037874991118e-23,True
+primary,XGBoost: extended vs base,legitimate payments (false alarms),65,106,0.0021292740209890204,0.004258548041978041,True
+secondary (base models),Logistic Regression vs Random Forest (base),fraud cases (catches),82,76,0.6909249767024591,0.6909249767024591,False
+secondary (base models),Logistic Regression vs Random Forest (base),legitimate payments (false alarms),105,24,2.804839880883607e-13,1.6829039285301642e-12,True
+secondary (base models),Logistic Regression vs XGBoost (base),fraud cases (catches),40,75,0.0014129574986076717,0.0028259149972153434,True
+secondary (base models),Logistic Regression vs XGBoost (base),legitimate payments (false alarms),57,16,1.5256583158538737e-06,6.102633263415495e-06,True
+secondary (base models),Random Forest vs XGBoost (base),fraud cases (catches),14,55,6.921916920059638e-07,3.460958460029819e-06,True
+secondary (base models),Random Forest vs XGBoost (base),legitimate payments (false alarms),20,60,8.580559867049611e-06,2.5741679601148834e-05,True
+secondary (extended models),Logistic Regression vs Random Forest (extended),fraud cases (catches),56,53,0.8481947835965666,1.0,False
+secondary (extended models),Logistic Regression vs Random Forest (extended),legitimate payments (false alarms),38,43,0.6569924675863577,1.0,False
+secondary (extended models),Logistic Regression vs XGBoost (extended),fraud cases (catches),105,7,1.4930154501196073e-23,5.972061800478429e-23,True
+secondary (extended models),Logistic Regression vs XGBoost (extended),legitimate payments (false alarms),114,0,9.62964972193618e-35,5.7777898331617076e-34,True
+secondary (extended models),Random Forest vs XGBoost (extended),fraud cases (catches),110,15,4.919475646459964e-19,1.4758426939379891e-18,True
+secondary (extended models),Random Forest vs XGBoost (extended),legitimate payments (false alarms),128,9,4.417855826116116e-28,2.208927913058058e-27,True
