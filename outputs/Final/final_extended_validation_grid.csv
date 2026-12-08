@@ -1,0 +1,9 @@
+model,setting,validation_average_precision,validation_roc_auc,training_seconds
+Logistic Regression,"C=1.0 (fixed, as in PR2)",0.8864661168757839,0.9981191393642818,2.2
+Random Forest,min_samples_leaf=10,0.8888767321480834,0.9980024064042846,39.9
+Random Forest,min_samples_leaf=25,0.8787695459465079,0.9978879795362957,34.5
+Random Forest,min_samples_leaf=50,0.8677125464890203,0.9977007799279496,38.5
+Random Forest,min_samples_leaf=100,0.8493883334418936,0.9973516850281747,37.4
+XGBoost,max_depth=3,0.89870188708037,0.9980877072756931,5.2
+XGBoost,max_depth=4,0.9021549678020291,0.9981154812372428,5.4
+XGBoost,max_depth=6,0.9021037705033957,0.9979692651907678,4.6

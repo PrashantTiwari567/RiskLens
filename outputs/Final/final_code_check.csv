@@ -1,0 +1,4 @@
+model,frozen_ap,rebuilt_ap,largest_score_difference,seconds,result
+Logistic Regression,0.7672,0.7672,0.0,1.1,identical
+Random Forest,0.8028,0.8028,4.440892098500626e-16,39.6,identical
+XGBoost,0.7957,0.7957,0.0,3.7,identical

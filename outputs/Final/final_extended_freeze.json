@@ -1,0 +1,186 @@
+{
+  "purpose": "Extended models, settings and thresholds frozen BEFORE the test partition is opened for them (final report).",
+  "created_utc": "2026-12-08T14:29:36+00:00",
+  "notebook": "notebooks/RiskLens_06_Extended_Models.ipynb",
+  "data": {
+    "base_features": [
+      "amount",
+      "category"
+    ],
+    "extended_features": [
+      "amount",
+      "category",
+      "merchant",
+      "age",
+      "gender"
+    ],
+    "excluded_columns": {
+      "transaction_id": "row ID",
+      "customer": "customer ID",
+      "step": "day number (time order only)",
+      "zipcodeOri": "same value in every row",
+      "zipMerchant": "same value in every row",
+      "split": "partition label",
+      "fraud": "the answer being predicted"
+    },
+    "target": "fraud",
+    "train_steps": [
+      0,
+      107
+    ],
+    "validation_steps": [
+      108,
+      143
+    ],
+    "test_steps": [
+      144,
+      179
+    ],
+    "train_file_sha256": "aa2c4b3d720a390efed7115447089f5cdd6eea0787d08cfd0f87486229782c0d",
+    "validation_file_sha256": "c28874b80291e38f77f5bc9f51760c4f01687d2b9ac71351479671796451b989"
+  },
+  "models": {
+    "Logistic Regression": {
+      "estimator": "LogisticRegression",
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42
+      },
+      "selected_threshold": 0.96,
+      "model_file": "final_extended_logistic_regression_pipeline.joblib",
+      "model_file_sha256": "641a34a44b84fc789444048dc7f90721e079f39989b972020a7c82189f5c56cd",
+      "validation": {
+        "average_precision": 0.8864661168757839,
+        "precision": 0.8072122052704577,
+        "recall": 0.8083333333333333,
+        "f1": 0.8077723802914643,
+        "fraud_amount_caught_share": 0.9667331024125598
+      }
+    },
+    "Random Forest": {
+      "estimator": "RandomForestClassifier",
+      "settings": {
+        "n_estimators": 300,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced_subsample",
+        "random_state": 42
+      },
+      "selected_threshold": 0.91,
+      "model_file": "final_extended_random_forest_pipeline.joblib",
+      "model_file_sha256": "4c0332221a24fd3f3f292de6a9ec74cc6fb557cf5ab6695cb2334a22536527a9",
+      "validation": {
+        "average_precision": 0.8888767321480834,
+        "precision": 0.812457221081451,
+        "recall": 0.8243055555555555,
+        "f1": 0.8183385039641502,
+        "fraud_amount_caught_share": 0.9662994483567252
+      }
+    },
+    "XGBoost": {
+      "estimator": "XGBClassifier",
+      "settings": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "scale_pos_weight": 75.9888888888889,
+        "tree_method": "hist",
+        "random_state": 42
+      },
+      "selected_threshold": 0.98,
+      "model_file": "final_extended_xgboost_pipeline.joblib",
+      "model_file_sha256": "43891b631c96c2efd4b104ac7f9ed37d04dd668bafa58c54fad823a87f83270d",
+      "validation": {
+        "average_precision": 0.9021549678020292,
+        "precision": 0.8943894389438944,
+        "recall": 0.7527777777777778,
+        "f1": 0.8174962292609351,
+        "fraud_amount_caught_share": 0.9521545625226394
+      }
+    }
+  },
+  "selection_rules": {
+    "settings": "highest validation average precision",
+    "threshold": "maximum validation F1 over thresholds 0.00-1.00 in steps of 0.01; ties: higher precision, then higher threshold"
+  },
+  "same_as_base_models": "preprocessing, settings grids, class weighting, seed and threshold rule; only the fields differ",
+  "checks_before_freeze": {
+    "code_check": {
+      "Logistic Regression": "identical",
+      "Random Forest": "identical",
+      "XGBoost": "identical"
+    },
+    "ablation_validation_average_precision": {
+      "Logistic Regression": {
+        "+ age group + gender": 0.7673,
+        "+ merchant": 0.8854,
+        "all five (extended)": 0.8865,
+        "amount + category (base fields)": 0.7672
+      },
+      "Random Forest": {
+        "+ age group + gender": 0.7854,
+        "+ merchant": 0.8986,
+        "all five (extended)": 0.8889,
+        "amount + category (base fields)": 0.7929
+      },
+      "XGBoost": {
+        "+ age group + gender": 0.8008,
+        "+ merchant": 0.8992,
+        "all five (extended)": 0.9022,
+        "amount + category (base fields)": 0.7957
+      }
+    },
+    "seed_check_smallest_gain_over_base": {
+      "Random Forest": {
+        "average_precision": 0.0841,
+        "f1": 0.0768
+      },
+      "XGBoost": {
+        "average_precision": 0.1064,
+        "f1": 0.0752
+      }
+    }
+  },
+  "test_set_use": "Second use of the test partition. The frozen base models (outputs/R3/r3_freeze.json) were scored on it once before, in notebook 04, and notebook 05 described those results. The extended models were built, tuned and given thresholds with training and validation data only, and their field list is every usable BankSim field, so it does not depend on any test result.",
+  "analysis_plan": {
+    "question": "On the 36 test days (steps 144-179), do the extended models do better than the frozen base models?",
+    "primary_metric": "F1 at each model's frozen threshold",
+    "secondary_metrics": [
+      "average precision",
+      "recall",
+      "precision",
+      "false alarms",
+      "share of fraud amount caught"
+    ],
+    "primary_comparisons": [
+      "Logistic Regression: extended vs base",
+      "Random Forest: extended vs base",
+      "XGBoost: extended vs base"
+    ],
+    "secondary_comparisons": "each pair of model types, within the base models and within the extended models",
+    "confidence_intervals": "95% percentile intervals from a day-block bootstrap: the 36 test days are resampled with replacement 2,000 times (seed 42), and both models in a comparison use the same resampled days",
+    "significance_tests": "exact McNemar tests on the paired decisions, run separately on fraud cases (catches) and on legitimate transactions (false alarms); Holm correction within each family of tests (primary family: 3 model types x 2 tests = 6 tests); alpha = 0.05",
+    "decision_rule": "an extended model is called better than its base model only if the 95% interval for the F1 difference (extended minus base) is entirely above 0, worse if entirely below 0, and not clearly different otherwise",
+    "descriptive_only": [
+      "missed fraud by category and by amount band",
+      "false-alarm rate and share of fraud caught by customer age group and gender",
+      "F1 by day"
+    ],
+    "after_the_test": "no retraining, re-tuning, threshold change or field change based on test results; anything done later is reported as exploratory"
+  },
+  "base_freeze": {
+    "file": "outputs/R3/r3_freeze.json",
+    "sha256": "d5952d958513fac61142bedb2fcec8a744d4206f65cf527d5c857a17d297c1f6",
+    "commit": "ea799f08ec7f0aea7ee44de949509bc58f42cf7e"
+  },
+  "test_partition_opened_before_freeze": false,
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}
