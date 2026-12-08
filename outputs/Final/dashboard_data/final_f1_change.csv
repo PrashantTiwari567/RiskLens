@@ -1,0 +1,4 @@
+Model,Model order,F1 base -> extended,F1 change (95% CI),Decision,Recall change (95% CI),Extra fraud caught,Extra false alarms (95% CI),f1_change,f1_change_low,f1_change_high
+Logistic Regression,1,0.705 -> 0.822,+0.116 (+0.099 to +0.134),Extended better,+0.187 (+0.164 to +0.208),+269 (Holm p < 0.001),"+32 (-4 to +73), Holm p = 0.077",0.1164775903738807,0.0987263155869761,0.1341615350224329
+Random Forest,2,0.726 -> 0.819,+0.093 (+0.076 to +0.112),Extended better,+0.189 (+0.169 to +0.209),+272 (Holm p < 0.001),"+118 (+83 to +151), Holm p < 0.001",0.0932429191235314,0.0759281937726406,0.1120748828649862
+XGBoost,3,0.735 -> 0.813,+0.078 (+0.064 to +0.092),Extended better,+0.094 (+0.076 to +0.112),+136 (Holm p < 0.001),"-41 (-74 to -8), Holm p = 0.004",0.0782324581098007,0.0636496087357141,0.091547214850931

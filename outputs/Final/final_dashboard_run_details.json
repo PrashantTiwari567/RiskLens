@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-08T16:17:30Z",
+  "notebook": "notebooks/RiskLens_08_Final_Dashboard_Data.ipynb",
+  "what_this_run_did": "Reshaped the saved final results of notebooks 06 and 07 into tables for Power BI. No model was trained or scored, no threshold was changed and no new test was run; counts were only re-expressed as rates and percentages.",
+  "inputs": {
+    "test metrics": {
+      "file": "outputs/Final/final_test_base_vs_extended.csv",
+      "sha256": "07150283d53912a265e5b55ca7229b14413f3d4ce1088c882ba9c9c958d6b31e"
+    },
+    "intervals": {
+      "file": "outputs/Final/final_stats_intervals.csv",
+      "sha256": "c2ae0f0040cd9cc5a1fc20453b53b93f6a07820abe240b7b2439d52ec603d839"
+    },
+    "primary summary": {
+      "file": "outputs/Final/final_stats_primary_summary.csv",
+      "sha256": "48b4093c76f2e87b6bf68657bd6d89f9485ade1fa274484867036078bb90d9ba"
+    },
+    "differences": {
+      "file": "outputs/Final/final_stats_differences.csv",
+      "sha256": "f855ccd6919eea862e873e56ddcd408ce0c6442263fa019ea72873907f13b313"
+    },
+    "miss rate by amount": {
+      "file": "outputs/Final/final_test_miss_rate_by_amount.csv",
+      "sha256": "fde3445fe3b63da263fb3f7ab6aeafbee5df571bb094dbb455816f5ba9297121"
+    },
+    "missed by category": {
+      "file": "outputs/Final/final_test_missed_by_category.csv",
+      "sha256": "629a8c322e92ff11160a9fca5d10c5cd0dc9acaa5bc37fe1544d48a617af2580"
+    },
+    "daily F1": {
+      "file": "outputs/Final/final_test_daily_f1.csv",
+      "sha256": "a71ccf9623db16134038c958d2fe6b16a07fe7bec865a2547ca1de9bb888ba19"
+    },
+    "group check": {
+      "file": "outputs/Final/final_test_group_check.csv",
+      "sha256": "3286d309bcb58ab85e145198368a3c4b919066abf009e6812664a7b168a05a03"
+    },
+    "gender ratios": {
+      "file": "outputs/Final/final_explore_gender_by_fields.csv",
+      "sha256": "c64b9c3eda693fe2b0bf43211d7a24c100ae980dc2bbe6d60cde3b06a4ecf39e"
+    }
+  },
+  "tables": {
+    "final_amount_band.csv": 36,
+    "final_category.csv": 72,
+    "final_daily_f1.csv": 216,
+    "final_f1_change.csv": 3,
+    "final_gender.csv": 12,
+    "final_gender_ratio.csv": 6,
+    "final_metrics.csv": 7
+  },
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3"
+  }
+}

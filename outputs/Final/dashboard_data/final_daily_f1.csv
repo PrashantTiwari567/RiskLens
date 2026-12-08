@@ -1,0 +1,217 @@
+Model,Version,System,Model order,Version order,Step,Test day,F1
+Logistic Regression,Base,Logistic Regression (base),1,1,144,1,0.6349206349206349
+Logistic Regression,Base,Logistic Regression (base),1,1,145,2,0.676923076923077
+Logistic Regression,Base,Logistic Regression (base),1,1,146,3,0.7142857142857143
+Logistic Regression,Base,Logistic Regression (base),1,1,147,4,0.704225352112676
+Logistic Regression,Base,Logistic Regression (base),1,1,148,5,0.5797101449275363
+Logistic Regression,Base,Logistic Regression (base),1,1,149,6,0.75
+Logistic Regression,Base,Logistic Regression (base),1,1,150,7,0.7878787878787878
+Logistic Regression,Base,Logistic Regression (base),1,1,151,8,0.6842105263157895
+Logistic Regression,Base,Logistic Regression (base),1,1,152,9,0.6956521739130435
+Logistic Regression,Base,Logistic Regression (base),1,1,153,10,0.825
+Logistic Regression,Base,Logistic Regression (base),1,1,154,11,0.8493150684931506
+Logistic Regression,Base,Logistic Regression (base),1,1,155,12,0.8055555555555556
+Logistic Regression,Base,Logistic Regression (base),1,1,156,13,0.7605633802816901
+Logistic Regression,Base,Logistic Regression (base),1,1,157,14,0.5333333333333333
+Logistic Regression,Base,Logistic Regression (base),1,1,158,15,0.7164179104477612
+Logistic Regression,Base,Logistic Regression (base),1,1,159,16,0.6388888888888888
+Logistic Regression,Base,Logistic Regression (base),1,1,160,17,0.5454545454545454
+Logistic Regression,Base,Logistic Regression (base),1,1,161,18,0.8285714285714286
+Logistic Regression,Base,Logistic Regression (base),1,1,162,19,0.8311688311688312
+Logistic Regression,Base,Logistic Regression (base),1,1,163,20,0.5573770491803278
+Logistic Regression,Base,Logistic Regression (base),1,1,164,21,0.7397260273972602
+Logistic Regression,Base,Logistic Regression (base),1,1,165,22,0.7792207792207793
+Logistic Regression,Base,Logistic Regression (base),1,1,166,23,0.6764705882352942
+Logistic Regression,Base,Logistic Regression (base),1,1,167,24,0.696969696969697
+Logistic Regression,Base,Logistic Regression (base),1,1,168,25,0.7164179104477612
+Logistic Regression,Base,Logistic Regression (base),1,1,169,26,0.7142857142857143
+Logistic Regression,Base,Logistic Regression (base),1,1,170,27,0.6060606060606061
+Logistic Regression,Base,Logistic Regression (base),1,1,171,28,0.6571428571428571
+Logistic Regression,Base,Logistic Regression (base),1,1,172,29,0.6451612903225806
+Logistic Regression,Base,Logistic Regression (base),1,1,173,30,0.7027027027027027
+Logistic Regression,Base,Logistic Regression (base),1,1,174,31,0.6571428571428571
+Logistic Regression,Base,Logistic Regression (base),1,1,175,32,0.6376811594202898
+Logistic Regression,Base,Logistic Regression (base),1,1,176,33,0.6349206349206349
+Logistic Regression,Base,Logistic Regression (base),1,1,177,34,0.6666666666666666
+Logistic Regression,Base,Logistic Regression (base),1,1,178,35,0.8115942028985508
+Logistic Regression,Base,Logistic Regression (base),1,1,179,36,0.8
+Logistic Regression,Extended,Logistic Regression (extended),1,2,144,1,0.7837837837837838
+Logistic Regression,Extended,Logistic Regression (extended),1,2,145,2,0.8533333333333334
+Logistic Regression,Extended,Logistic Regression (extended),1,2,146,3,0.8311688311688312
+Logistic Regression,Extended,Logistic Regression (extended),1,2,147,4,0.8157894736842105
+Logistic Regression,Extended,Logistic Regression (extended),1,2,148,5,0.7733333333333333
+Logistic Regression,Extended,Logistic Regression (extended),1,2,149,6,0.8571428571428571
+Logistic Regression,Extended,Logistic Regression (extended),1,2,150,7,0.8333333333333334
+Logistic Regression,Extended,Logistic Regression (extended),1,2,151,8,0.8354430379746836
+Logistic Regression,Extended,Logistic Regression (extended),1,2,152,9,0.8674698795180723
+Logistic Regression,Extended,Logistic Regression (extended),1,2,153,10,0.8705882352941177
+Logistic Regression,Extended,Logistic Regression (extended),1,2,154,11,0.925
+Logistic Regression,Extended,Logistic Regression (extended),1,2,155,12,0.8974358974358975
+Logistic Regression,Extended,Logistic Regression (extended),1,2,156,13,0.8051948051948052
+Logistic Regression,Extended,Logistic Regression (extended),1,2,157,14,0.7631578947368421
+Logistic Regression,Extended,Logistic Regression (extended),1,2,158,15,0.7894736842105263
+Logistic Regression,Extended,Logistic Regression (extended),1,2,159,16,0.821917808219178
+Logistic Regression,Extended,Logistic Regression (extended),1,2,160,17,0.7297297297297297
+Logistic Regression,Extended,Logistic Regression (extended),1,2,161,18,0.8888888888888888
+Logistic Regression,Extended,Logistic Regression (extended),1,2,162,19,0.8860759493670886
+Logistic Regression,Extended,Logistic Regression (extended),1,2,163,20,0.7123287671232876
+Logistic Regression,Extended,Logistic Regression (extended),1,2,164,21,0.8607594936708861
+Logistic Regression,Extended,Logistic Regression (extended),1,2,165,22,0.8
+Logistic Regression,Extended,Logistic Regression (extended),1,2,166,23,0.7804878048780488
+Logistic Regression,Extended,Logistic Regression (extended),1,2,167,24,0.821917808219178
+Logistic Regression,Extended,Logistic Regression (extended),1,2,168,25,0.8461538461538461
+Logistic Regression,Extended,Logistic Regression (extended),1,2,169,26,0.8115942028985508
+Logistic Regression,Extended,Logistic Regression (extended),1,2,170,27,0.8266666666666667
+Logistic Regression,Extended,Logistic Regression (extended),1,2,171,28,0.8333333333333334
+Logistic Regression,Extended,Logistic Regression (extended),1,2,172,29,0.691358024691358
+Logistic Regression,Extended,Logistic Regression (extended),1,2,173,30,0.8148148148148148
+Logistic Regression,Extended,Logistic Regression (extended),1,2,174,31,0.7792207792207793
+Logistic Regression,Extended,Logistic Regression (extended),1,2,175,32,0.8205128205128205
+Logistic Regression,Extended,Logistic Regression (extended),1,2,176,33,0.7631578947368421
+Logistic Regression,Extended,Logistic Regression (extended),1,2,177,34,0.8461538461538461
+Logistic Regression,Extended,Logistic Regression (extended),1,2,178,35,0.875
+Logistic Regression,Extended,Logistic Regression (extended),1,2,179,36,0.8461538461538461
+Random Forest,Base,Random Forest (base),2,1,144,1,0.6229508196721312
+Random Forest,Base,Random Forest (base),2,1,145,2,0.7076923076923077
+Random Forest,Base,Random Forest (base),2,1,146,3,0.7647058823529411
+Random Forest,Base,Random Forest (base),2,1,147,4,0.75
+Random Forest,Base,Random Forest (base),2,1,148,5,0.6349206349206349
+Random Forest,Base,Random Forest (base),2,1,149,6,0.8235294117647058
+Random Forest,Base,Random Forest (base),2,1,150,7,0.7575757575757576
+Random Forest,Base,Random Forest (base),2,1,151,8,0.8055555555555556
+Random Forest,Base,Random Forest (base),2,1,152,9,0.71875
+Random Forest,Base,Random Forest (base),2,1,153,10,0.8266666666666667
+Random Forest,Base,Random Forest (base),2,1,154,11,0.8493150684931506
+Random Forest,Base,Random Forest (base),2,1,155,12,0.8732394366197183
+Random Forest,Base,Random Forest (base),2,1,156,13,0.7272727272727273
+Random Forest,Base,Random Forest (base),2,1,157,14,0.696969696969697
+Random Forest,Base,Random Forest (base),2,1,158,15,0.71875
+Random Forest,Base,Random Forest (base),2,1,159,16,0.6764705882352942
+Random Forest,Base,Random Forest (base),2,1,160,17,0.5901639344262295
+Random Forest,Base,Random Forest (base),2,1,161,18,0.782608695652174
+Random Forest,Base,Random Forest (base),2,1,162,19,0.8378378378378378
+Random Forest,Base,Random Forest (base),2,1,163,20,0.65625
+Random Forest,Base,Random Forest (base),2,1,164,21,0.8059701492537313
+Random Forest,Base,Random Forest (base),2,1,165,22,0.6567164179104478
+Random Forest,Base,Random Forest (base),2,1,166,23,0.6666666666666666
+Random Forest,Base,Random Forest (base),2,1,167,24,0.7246376811594203
+Random Forest,Base,Random Forest (base),2,1,168,25,0.7384615384615385
+Random Forest,Base,Random Forest (base),2,1,169,26,0.7272727272727273
+Random Forest,Base,Random Forest (base),2,1,170,27,0.5454545454545454
+Random Forest,Base,Random Forest (base),2,1,171,28,0.7536231884057971
+Random Forest,Base,Random Forest (base),2,1,172,29,0.6984126984126984
+Random Forest,Base,Random Forest (base),2,1,173,30,0.6857142857142857
+Random Forest,Base,Random Forest (base),2,1,174,31,0.59375
+Random Forest,Base,Random Forest (base),2,1,175,32,0.6875
+Random Forest,Base,Random Forest (base),2,1,176,33,0.6129032258064516
+Random Forest,Base,Random Forest (base),2,1,177,34,0.6984126984126984
+Random Forest,Base,Random Forest (base),2,1,178,35,0.8115942028985508
+Random Forest,Base,Random Forest (base),2,1,179,36,0.7887323943661971
+Random Forest,Extended,Random Forest (extended),2,2,144,1,0.7671232876712328
+Random Forest,Extended,Random Forest (extended),2,2,145,2,0.8533333333333334
+Random Forest,Extended,Random Forest (extended),2,2,146,3,0.8536585365853658
+Random Forest,Extended,Random Forest (extended),2,2,147,4,0.810126582278481
+Random Forest,Extended,Random Forest (extended),2,2,148,5,0.7532467532467533
+Random Forest,Extended,Random Forest (extended),2,2,149,6,0.8395061728395061
+Random Forest,Extended,Random Forest (extended),2,2,150,7,0.810126582278481
+Random Forest,Extended,Random Forest (extended),2,2,151,8,0.8536585365853658
+Random Forest,Extended,Random Forest (extended),2,2,152,9,0.8395061728395061
+Random Forest,Extended,Random Forest (extended),2,2,153,10,0.8571428571428571
+Random Forest,Extended,Random Forest (extended),2,2,154,11,0.9230769230769232
+Random Forest,Extended,Random Forest (extended),2,2,155,12,0.8641975308641975
+Random Forest,Extended,Random Forest (extended),2,2,156,13,0.7792207792207793
+Random Forest,Extended,Random Forest (extended),2,2,157,14,0.7368421052631579
+Random Forest,Extended,Random Forest (extended),2,2,158,15,0.8157894736842105
+Random Forest,Extended,Random Forest (extended),2,2,159,16,0.8648648648648649
+Random Forest,Extended,Random Forest (extended),2,2,160,17,0.7901234567901234
+Random Forest,Extended,Random Forest (extended),2,2,161,18,0.8888888888888888
+Random Forest,Extended,Random Forest (extended),2,2,162,19,0.8717948717948718
+Random Forest,Extended,Random Forest (extended),2,2,163,20,0.7671232876712328
+Random Forest,Extended,Random Forest (extended),2,2,164,21,0.85
+Random Forest,Extended,Random Forest (extended),2,2,165,22,0.7894736842105263
+Random Forest,Extended,Random Forest (extended),2,2,166,23,0.7654320987654321
+Random Forest,Extended,Random Forest (extended),2,2,167,24,0.821917808219178
+Random Forest,Extended,Random Forest (extended),2,2,168,25,0.8860759493670886
+Random Forest,Extended,Random Forest (extended),2,2,169,26,0.8
+Random Forest,Extended,Random Forest (extended),2,2,170,27,0.8055555555555556
+Random Forest,Extended,Random Forest (extended),2,2,171,28,0.8536585365853658
+Random Forest,Extended,Random Forest (extended),2,2,172,29,0.7532467532467533
+Random Forest,Extended,Random Forest (extended),2,2,173,30,0.7901234567901234
+Random Forest,Extended,Random Forest (extended),2,2,174,31,0.759493670886076
+Random Forest,Extended,Random Forest (extended),2,2,175,32,0.7605633802816901
+Random Forest,Extended,Random Forest (extended),2,2,176,33,0.7222222222222222
+Random Forest,Extended,Random Forest (extended),2,2,177,34,0.8354430379746836
+Random Forest,Extended,Random Forest (extended),2,2,178,35,0.8536585365853658
+Random Forest,Extended,Random Forest (extended),2,2,179,36,0.868421052631579
+XGBoost,Base,XGBoost (base),3,1,144,1,0.6349206349206349
+XGBoost,Base,XGBoost (base),3,1,145,2,0.71875
+XGBoost,Base,XGBoost (base),3,1,146,3,0.7887323943661971
+XGBoost,Base,XGBoost (base),3,1,147,4,0.75
+XGBoost,Base,XGBoost (base),3,1,148,5,0.676056338028169
+XGBoost,Base,XGBoost (base),3,1,149,6,0.7887323943661971
+XGBoost,Base,XGBoost (base),3,1,150,7,0.7878787878787878
+XGBoost,Base,XGBoost (base),3,1,151,8,0.7631578947368421
+XGBoost,Base,XGBoost (base),3,1,152,9,0.7058823529411765
+XGBoost,Base,XGBoost (base),3,1,153,10,0.8157894736842105
+XGBoost,Base,XGBoost (base),3,1,154,11,0.88
+XGBoost,Base,XGBoost (base),3,1,155,12,0.8493150684931506
+XGBoost,Base,XGBoost (base),3,1,156,13,0.7605633802816901
+XGBoost,Base,XGBoost (base),3,1,157,14,0.7076923076923077
+XGBoost,Base,XGBoost (base),3,1,158,15,0.7272727272727273
+XGBoost,Base,XGBoost (base),3,1,159,16,0.6842105263157895
+XGBoost,Base,XGBoost (base),3,1,160,17,0.59375
+XGBoost,Base,XGBoost (base),3,1,161,18,0.8115942028985508
+XGBoost,Base,XGBoost (base),3,1,162,19,0.8533333333333334
+XGBoost,Base,XGBoost (base),3,1,163,20,0.6567164179104478
+XGBoost,Base,XGBoost (base),3,1,164,21,0.7777777777777778
+XGBoost,Base,XGBoost (base),3,1,165,22,0.6857142857142857
+XGBoost,Base,XGBoost (base),3,1,166,23,0.6666666666666666
+XGBoost,Base,XGBoost (base),3,1,167,24,0.7647058823529411
+XGBoost,Base,XGBoost (base),3,1,168,25,0.7647058823529411
+XGBoost,Base,XGBoost (base),3,1,169,26,0.7246376811594203
+XGBoost,Base,XGBoost (base),3,1,170,27,0.6176470588235294
+XGBoost,Base,XGBoost (base),3,1,171,28,0.7272727272727273
+XGBoost,Base,XGBoost (base),3,1,172,29,0.6666666666666666
+XGBoost,Base,XGBoost (base),3,1,173,30,0.7222222222222222
+XGBoost,Base,XGBoost (base),3,1,174,31,0.6571428571428571
+XGBoost,Base,XGBoost (base),3,1,175,32,0.6764705882352942
+XGBoost,Base,XGBoost (base),3,1,176,33,0.576271186440678
+XGBoost,Base,XGBoost (base),3,1,177,34,0.7272727272727273
+XGBoost,Base,XGBoost (base),3,1,178,35,0.8611111111111112
+XGBoost,Base,XGBoost (base),3,1,179,36,0.7945205479452054
+XGBoost,Extended,XGBoost (extended),3,2,144,1,0.7058823529411765
+XGBoost,Extended,XGBoost (extended),3,2,145,2,0.8333333333333334
+XGBoost,Extended,XGBoost (extended),3,2,146,3,0.7887323943661971
+XGBoost,Extended,XGBoost (extended),3,2,147,4,0.8115942028985508
+XGBoost,Extended,XGBoost (extended),3,2,148,5,0.7536231884057971
+XGBoost,Extended,XGBoost (extended),3,2,149,6,0.8493150684931506
+XGBoost,Extended,XGBoost (extended),3,2,150,7,0.8266666666666667
+XGBoost,Extended,XGBoost (extended),3,2,151,8,0.9066666666666666
+XGBoost,Extended,XGBoost (extended),3,2,152,9,0.8311688311688312
+XGBoost,Extended,XGBoost (extended),3,2,153,10,0.85
+XGBoost,Extended,XGBoost (extended),3,2,154,11,0.9066666666666666
+XGBoost,Extended,XGBoost (extended),3,2,155,12,0.918918918918919
+XGBoost,Extended,XGBoost (extended),3,2,156,13,0.8285714285714286
+XGBoost,Extended,XGBoost (extended),3,2,157,14,0.7605633802816901
+XGBoost,Extended,XGBoost (extended),3,2,158,15,0.8
+XGBoost,Extended,XGBoost (extended),3,2,159,16,0.8285714285714286
+XGBoost,Extended,XGBoost (extended),3,2,160,17,0.6956521739130435
+XGBoost,Extended,XGBoost (extended),3,2,161,18,0.8831168831168831
+XGBoost,Extended,XGBoost (extended),3,2,162,19,0.88
+XGBoost,Extended,XGBoost (extended),3,2,163,20,0.6865671641791045
+XGBoost,Extended,XGBoost (extended),3,2,164,21,0.8767123287671232
+XGBoost,Extended,XGBoost (extended),3,2,165,22,0.7941176470588235
+XGBoost,Extended,XGBoost (extended),3,2,166,23,0.7837837837837838
+XGBoost,Extended,XGBoost (extended),3,2,167,24,0.8
+XGBoost,Extended,XGBoost (extended),3,2,168,25,0.8493150684931506
+XGBoost,Extended,XGBoost (extended),3,2,169,26,0.7941176470588235
+XGBoost,Extended,XGBoost (extended),3,2,170,27,0.7352941176470589
+XGBoost,Extended,XGBoost (extended),3,2,171,28,0.8378378378378378
+XGBoost,Extended,XGBoost (extended),3,2,172,29,0.6470588235294118
+XGBoost,Extended,XGBoost (extended),3,2,173,30,0.8493150684931506
+XGBoost,Extended,XGBoost (extended),3,2,174,31,0.7945205479452054
+XGBoost,Extended,XGBoost (extended),3,2,175,32,0.8
+XGBoost,Extended,XGBoost (extended),3,2,176,33,0.7352941176470589
+XGBoost,Extended,XGBoost (extended),3,2,177,34,0.8333333333333334
+XGBoost,Extended,XGBoost (extended),3,2,178,35,0.8648648648648649
+XGBoost,Extended,XGBoost (extended),3,2,179,36,0.8732394366197183

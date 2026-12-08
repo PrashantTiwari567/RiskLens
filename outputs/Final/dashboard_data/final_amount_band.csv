@@ -1,0 +1,37 @@
+Model,Version,System,Model order,Version order,Amount band,Band order,Fraud cases,Fraud missed,Fraud caught,Share of fraud missed (%),Share of fraud caught (%)
+Logistic Regression,Base,Logistic Regression (base),1,1,Under 50,1,138,138,0,100.0,0.0
+Logistic Regression,Base,Logistic Regression (base),1,1,50 to 100,2,103,103,0,100.0,0.0
+Logistic Regression,Base,Logistic Regression (base),1,1,100 to 250,3,358,253,105,70.6703910614525,29.32960893854749
+Logistic Regression,Base,Logistic Regression (base),1,1,250 to 500,4,467,66,401,14.13276231263383,85.86723768736617
+Logistic Regression,Base,Logistic Regression (base),1,1,"500 to 1,000",5,256,0,256,0.0,100.0
+Logistic Regression,Base,Logistic Regression (base),1,1,"1,000 and over",6,118,0,118,0.0,100.0
+Logistic Regression,Extended,Logistic Regression (extended),1,2,Under 50,1,138,103,35,74.63768115942028,25.36231884057971
+Logistic Regression,Extended,Logistic Regression (extended),1,2,50 to 100,2,103,77,26,74.75728155339806,25.24271844660194
+Logistic Regression,Extended,Logistic Regression (extended),1,2,100 to 250,3,358,105,253,29.32960893854748,70.67039106145252
+Logistic Regression,Extended,Logistic Regression (extended),1,2,250 to 500,4,467,6,461,1.2847965738758,98.7152034261242
+Logistic Regression,Extended,Logistic Regression (extended),1,2,"500 to 1,000",5,256,0,256,0.0,100.0
+Logistic Regression,Extended,Logistic Regression (extended),1,2,"1,000 and over",6,118,0,118,0.0,100.0
+Random Forest,Base,Random Forest (base),2,1,Under 50,1,138,138,0,100.0,0.0
+Random Forest,Base,Random Forest (base),2,1,50 to 100,2,103,103,0,100.0,0.0
+Random Forest,Base,Random Forest (base),2,1,100 to 250,3,358,275,83,76.81564245810057,23.184357541899438
+Random Forest,Base,Random Forest (base),2,1,250 to 500,4,467,40,427,8.56531049250535,91.43468950749465
+Random Forest,Base,Random Forest (base),2,1,"500 to 1,000",5,256,10,246,3.90625,96.09375
+Random Forest,Base,Random Forest (base),2,1,"1,000 and over",6,118,0,118,0.0,100.0
+Random Forest,Extended,Random Forest (extended),2,2,Under 50,1,138,106,32,76.81159420289855,23.188405797101453
+Random Forest,Extended,Random Forest (extended),2,2,50 to 100,2,103,79,24,76.69902912621359,23.300970873786408
+Random Forest,Extended,Random Forest (extended),2,2,100 to 250,3,358,94,264,26.25698324022346,73.74301675977655
+Random Forest,Extended,Random Forest (extended),2,2,250 to 500,4,467,10,457,2.14132762312633,97.85867237687367
+Random Forest,Extended,Random Forest (extended),2,2,"500 to 1,000",5,256,5,251,1.953125,98.046875
+Random Forest,Extended,Random Forest (extended),2,2,"1,000 and over",6,118,0,118,0.0,100.0
+XGBoost,Base,XGBoost (base),3,1,Under 50,1,138,138,0,100.0,0.0
+XGBoost,Base,XGBoost (base),3,1,50 to 100,2,103,103,0,100.0,0.0
+XGBoost,Base,XGBoost (base),3,1,100 to 250,3,358,254,104,70.94972067039106,29.05027932960894
+XGBoost,Base,XGBoost (base),3,1,250 to 500,4,467,30,437,6.423982869379009,93.576017130621
+XGBoost,Base,XGBoost (base),3,1,"500 to 1,000",5,256,0,256,0.0,100.0
+XGBoost,Base,XGBoost (base),3,1,"1,000 and over",6,118,0,118,0.0,100.0
+XGBoost,Extended,XGBoost (extended),3,2,Under 50,1,138,111,27,80.43478260869566,19.565217391304344
+XGBoost,Extended,XGBoost (extended),3,2,50 to 100,2,103,84,19,81.55339805825243,18.446601941747577
+XGBoost,Extended,XGBoost (extended),3,2,100 to 250,3,358,185,173,51.675977653631286,48.324022346368714
+XGBoost,Extended,XGBoost (extended),3,2,250 to 500,4,467,9,458,1.9271948608137,98.0728051391863
+XGBoost,Extended,XGBoost (extended),3,2,"500 to 1,000",5,256,0,256,0.0,100.0
+XGBoost,Extended,XGBoost (extended),3,2,"1,000 and over",6,118,0,118,0.0,100.0

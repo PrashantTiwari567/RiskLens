@@ -1,0 +1,7 @@
+Model,Version,System,Model order,Version order,False alarms per 10k: women vs men,Women / men (95% CI),Reading,ratio,ratio_low,ratio_high
+Logistic Regression,Base,Logistic Regression (base),1,1,13.3 vs 13.3,1.00 (0.72 to 1.43),No clear gap,1.0034348500462509,0.7237128199388977,1.4319246854743894
+Logistic Regression,Extended,Logistic Regression (extended),1,2,20.4 vs 10.1,2.02 (1.55 to 2.72),Higher for women,2.0230709919422063,1.5536000083594037,2.7196136641995388
+Random Forest,Base,Random Forest (base),2,1,6.3 vs 8.2,0.76 (0.52 to 1.10),No clear gap,0.7583356487913309,0.521037270836954,1.0999296980743218
+Random Forest,Extended,Random Forest (extended),2,2,20.0 vs 11.4,1.75 (1.38 to 2.24),Higher for women,1.7486327901541276,1.382162864405081,2.2421429766659915
+XGBoost,Base,XGBoost (base),3,1,10.1 vs 10.3,0.99 (0.66 to 1.56),No clear gap,0.9881845594632388,0.6623134823159657,1.561543784419961
+XGBoost,Extended,XGBoost (extended),3,2,8.1 vs 5.9,1.37 (0.93 to 2.14),No clear gap,1.3683745484856904,0.9269911295203208,2.1361052809639363

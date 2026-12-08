@@ -1,0 +1,13 @@
+Model,Version,System,Model order,Version order,Gender,Gender order,Legitimate payments,False alarms,False alarms per 10k legitimate payments,Fraud cases,Fraud caught,Share of fraud caught (%)
+Logistic Regression,Base,Logistic Regression (base),1,1,Women,1,71980,96,13.33703806612948,946,566,59.830866807610995
+Logistic Regression,Base,Logistic Regression (base),1,1,Men,2,59437,79,13.291384154651142,493,313,63.488843813387426
+Logistic Regression,Extended,Logistic Regression (extended),1,2,Women,1,71980,147,20.422339538760767,946,772,81.60676532769556
+Logistic Regression,Extended,Logistic Regression (extended),1,2,Men,2,59437,60,10.094722142773021,493,376,76.26774847870182
+Random Forest,Base,Random Forest (base),2,1,Women,1,71980,45,6.251736593498194,946,563,59.51374207188161
+Random Forest,Base,Random Forest (base),2,1,Men,2,59437,49,8.244023083264633,493,310,62.88032454361055
+Random Forest,Extended,Random Forest (extended),2,2,Women,1,71980,144,20.00555709919422,946,773,81.71247357293869
+Random Forest,Extended,Random Forest (extended),2,2,Men,2,59437,68,11.440685095142756,493,372,75.45638945233266
+XGBoost,Base,XGBoost (base),3,1,Women,1,71980,73,10.141706029452626,946,595,62.89640591966173
+XGBoost,Base,XGBoost (base),3,1,Men,2,59437,61,10.262967511819237,493,319,64.70588235294117
+XGBoost,Extended,XGBoost (extended),3,2,Women,1,71980,58,8.057793831619895,946,698,73.78435517970402
+XGBoost,Extended,XGBoost (extended),3,2,Men,2,59437,35,5.888587916617595,493,352,71.39959432048681

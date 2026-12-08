@@ -1,0 +1,73 @@
+Model,Version,System,Model order,Version order,Category,Category label,Fraud cases,Fraud missed,Fraud caught,Share of fraud missed (%)
+Logistic Regression,Base,Logistic Regression (base),1,1,sportsandtoys,Sports & toys,344,72,272,20.930232558139537
+Logistic Regression,Base,Logistic Regression (base),1,1,health,Health,336,149,187,44.345238095238095
+Logistic Regression,Base,Logistic Regression (base),1,1,wellnessandbeauty,Wellness & beauty,170,121,49,71.17647058823529
+Logistic Regression,Base,Logistic Regression (base),1,1,hotelservices,Hotel services,128,39,89,30.46875
+Logistic Regression,Base,Logistic Regression (base),1,1,travel,Travel,114,6,108,5.2631578947368425
+Logistic Regression,Base,Logistic Regression (base),1,1,leisure,Leisure,88,0,88,0.0
+Logistic Regression,Base,Logistic Regression (base),1,1,hyper,Hypermarkets,64,61,3,95.3125
+Logistic Regression,Base,Logistic Regression (base),1,1,home,Home,54,28,26,51.851851851851855
+Logistic Regression,Base,Logistic Regression (base),1,1,otherservices,Other services,48,18,30,37.5
+Logistic Regression,Base,Logistic Regression (base),1,1,tech,Tech,38,19,19,50.0
+Logistic Regression,Base,Logistic Regression (base),1,1,barsandrestaurants,Bars & restaurants,30,28,2,93.33333333333333
+Logistic Regression,Base,Logistic Regression (base),1,1,fashion,Fashion,26,19,7,73.07692307692308
+Logistic Regression,Extended,Logistic Regression (extended),1,2,sportsandtoys,Sports & toys,344,10,334,2.9069767441860463
+Logistic Regression,Extended,Logistic Regression (extended),1,2,health,Health,336,64,272,19.047619047619047
+Logistic Regression,Extended,Logistic Regression (extended),1,2,wellnessandbeauty,Wellness & beauty,170,84,86,49.411764705882355
+Logistic Regression,Extended,Logistic Regression (extended),1,2,hotelservices,Hotel services,128,8,120,6.25
+Logistic Regression,Extended,Logistic Regression (extended),1,2,travel,Travel,114,5,109,4.385964912280702
+Logistic Regression,Extended,Logistic Regression (extended),1,2,leisure,Leisure,88,0,88,0.0
+Logistic Regression,Extended,Logistic Regression (extended),1,2,hyper,Hypermarkets,64,54,10,84.375
+Logistic Regression,Extended,Logistic Regression (extended),1,2,home,Home,54,9,45,16.666666666666668
+Logistic Regression,Extended,Logistic Regression (extended),1,2,otherservices,Other services,48,11,37,22.916666666666668
+Logistic Regression,Extended,Logistic Regression (extended),1,2,tech,Tech,38,9,29,23.68421052631579
+Logistic Regression,Extended,Logistic Regression (extended),1,2,barsandrestaurants,Bars & restaurants,30,25,5,83.33333333333333
+Logistic Regression,Extended,Logistic Regression (extended),1,2,fashion,Fashion,26,12,14,46.15384615384615
+Random Forest,Base,Random Forest (base),2,1,sportsandtoys,Sports & toys,344,113,231,32.848837209302324
+Random Forest,Base,Random Forest (base),2,1,health,Health,336,160,176,47.61904761904762
+Random Forest,Base,Random Forest (base),2,1,wellnessandbeauty,Wellness & beauty,170,88,82,51.76470588235294
+Random Forest,Base,Random Forest (base),2,1,hotelservices,Hotel services,128,43,85,33.59375
+Random Forest,Base,Random Forest (base),2,1,travel,Travel,114,18,96,15.789473684210526
+Random Forest,Base,Random Forest (base),2,1,leisure,Leisure,88,10,78,11.363636363636363
+Random Forest,Base,Random Forest (base),2,1,hyper,Hypermarkets,64,40,24,62.5
+Random Forest,Base,Random Forest (base),2,1,home,Home,54,29,25,53.7037037037037
+Random Forest,Base,Random Forest (base),2,1,otherservices,Other services,48,18,30,37.5
+Random Forest,Base,Random Forest (base),2,1,tech,Tech,38,12,26,31.57894736842105
+Random Forest,Base,Random Forest (base),2,1,barsandrestaurants,Bars & restaurants,30,23,7,76.66666666666667
+Random Forest,Base,Random Forest (base),2,1,fashion,Fashion,26,12,14,46.15384615384615
+Random Forest,Extended,Random Forest (extended),2,2,sportsandtoys,Sports & toys,344,16,328,4.651162790697675
+Random Forest,Extended,Random Forest (extended),2,2,health,Health,336,88,248,26.19047619047619
+Random Forest,Extended,Random Forest (extended),2,2,wellnessandbeauty,Wellness & beauty,170,65,105,38.23529411764706
+Random Forest,Extended,Random Forest (extended),2,2,hotelservices,Hotel services,128,17,111,13.28125
+Random Forest,Extended,Random Forest (extended),2,2,travel,Travel,114,3,111,2.6315789473684212
+Random Forest,Extended,Random Forest (extended),2,2,leisure,Leisure,88,0,88,0.0
+Random Forest,Extended,Random Forest (extended),2,2,hyper,Hypermarkets,64,34,30,53.125
+Random Forest,Extended,Random Forest (extended),2,2,home,Home,54,13,41,24.074074074074073
+Random Forest,Extended,Random Forest (extended),2,2,otherservices,Other services,48,11,37,22.916666666666668
+Random Forest,Extended,Random Forest (extended),2,2,tech,Tech,38,8,30,21.05263157894737
+Random Forest,Extended,Random Forest (extended),2,2,barsandrestaurants,Bars & restaurants,30,27,3,90.0
+Random Forest,Extended,Random Forest (extended),2,2,fashion,Fashion,26,12,14,46.15384615384615
+XGBoost,Base,XGBoost (base),3,1,sportsandtoys,Sports & toys,344,104,240,30.232558139534884
+XGBoost,Base,XGBoost (base),3,1,health,Health,336,152,184,45.23809523809524
+XGBoost,Base,XGBoost (base),3,1,wellnessandbeauty,Wellness & beauty,170,93,77,54.705882352941174
+XGBoost,Base,XGBoost (base),3,1,hotelservices,Hotel services,128,41,87,32.03125
+XGBoost,Base,XGBoost (base),3,1,travel,Travel,114,7,107,6.140350877192983
+XGBoost,Base,XGBoost (base),3,1,leisure,Leisure,88,0,88,0.0
+XGBoost,Base,XGBoost (base),3,1,hyper,Hypermarkets,64,36,28,56.25
+XGBoost,Base,XGBoost (base),3,1,home,Home,54,28,26,51.851851851851855
+XGBoost,Base,XGBoost (base),3,1,otherservices,Other services,48,16,32,33.333333333333336
+XGBoost,Base,XGBoost (base),3,1,tech,Tech,38,12,26,31.57894736842105
+XGBoost,Base,XGBoost (base),3,1,barsandrestaurants,Bars & restaurants,30,24,6,80.0
+XGBoost,Base,XGBoost (base),3,1,fashion,Fashion,26,12,14,46.15384615384615
+XGBoost,Extended,XGBoost (extended),3,2,sportsandtoys,Sports & toys,344,33,311,9.593023255813954
+XGBoost,Extended,XGBoost (extended),3,2,health,Health,336,113,223,33.63095238095238
+XGBoost,Extended,XGBoost (extended),3,2,wellnessandbeauty,Wellness & beauty,170,84,86,49.411764705882355
+XGBoost,Extended,XGBoost (extended),3,2,hotelservices,Hotel services,128,23,105,17.96875
+XGBoost,Extended,XGBoost (extended),3,2,travel,Travel,114,4,110,3.508771929824561
+XGBoost,Extended,XGBoost (extended),3,2,leisure,Leisure,88,0,88,0.0
+XGBoost,Extended,XGBoost (extended),3,2,hyper,Hypermarkets,64,52,12,81.25
+XGBoost,Extended,XGBoost (extended),3,2,home,Home,54,19,35,35.18518518518518
+XGBoost,Extended,XGBoost (extended),3,2,otherservices,Other services,48,14,34,29.166666666666668
+XGBoost,Extended,XGBoost (extended),3,2,tech,Tech,38,10,28,26.31578947368421
+XGBoost,Extended,XGBoost (extended),3,2,barsandrestaurants,Bars & restaurants,30,25,5,83.33333333333333
+XGBoost,Extended,XGBoost (extended),3,2,fashion,Fashion,26,12,14,46.15384615384615
