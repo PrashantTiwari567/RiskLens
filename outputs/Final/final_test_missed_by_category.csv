@@ -1,0 +1,13 @@
+category,fraud_cases,Logistic Regression (base),Logistic Regression (extended),Random Forest (base),Random Forest (extended),XGBoost (base),XGBoost (extended)
+es_sportsandtoys,344,72,10,113,16,104,33
+es_health,336,149,64,160,88,152,113
+es_wellnessandbeauty,170,121,84,88,65,93,84
+es_hotelservices,128,39,8,43,17,41,23
+es_travel,114,6,5,18,3,7,4
+es_leisure,88,0,0,10,0,0,0
+es_hyper,64,61,54,40,34,36,52
+es_home,54,28,9,29,13,28,19
+es_otherservices,48,18,11,18,11,16,14
+es_tech,38,19,9,12,8,12,10
+es_barsandrestaurants,30,28,25,23,27,24,25
+es_fashion,26,19,12,12,12,12,12

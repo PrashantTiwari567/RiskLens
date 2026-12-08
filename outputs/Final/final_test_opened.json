@@ -1,0 +1,8 @@
+{
+  "opened_utc": "2026-12-08T14:32:43+00:00",
+  "freeze_commit": "4da4ea85777b543a9cb5f7aa0b2ab3254915ff27",
+  "freeze_commit_time": "2026-12-08T08:31:22-06:00",
+  "freeze_pushed": true,
+  "test_file_sha256": "63c501185c7f6e631eb9696e8ae48080332812d9ffe3ac87c830915b14284e31",
+  "base_results_reproduced": true
+}

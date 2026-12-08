@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-12-08T14:34:11+00:00",
+  "purpose": "One-time test evaluation of the frozen extended models (final report)",
+  "freeze_file": "final_extended_freeze.json",
+  "opened_utc": "2026-12-08T14:32:43+00:00",
+  "freeze_commit": "4da4ea85777b543a9cb5f7aa0b2ab3254915ff27",
+  "freeze_commit_time": "2026-12-08T08:31:22-06:00",
+  "freeze_pushed": true,
+  "test_file_sha256": "63c501185c7f6e631eb9696e8ae48080332812d9ffe3ac87c830915b14284e31",
+  "base_results_reproduced": true,
+  "test_partition": {
+    "rows": 133231,
+    "fraud": 1440,
+    "steps": [
+      144,
+      179
+    ]
+  },
+  "thresholds": {
+    "Logistic Regression": 0.96,
+    "Random Forest": 0.91,
+    "XGBoost": 0.98
+  },
+  "test_set_use": "second use of the test partition, declared in the freeze file before it was opened",
+  "retuned_after_test": false,
+  "retrained_after_test": false,
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}
